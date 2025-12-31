@@ -1,0 +1,26 @@
+location_id,name,kabupaten_kota,latitude,longitude,demand_ton,priority,type,time_window_start,time_window_end,service_time_min
+LOC_001,Pasar Petisah Medan,Kota Medan,3.5876,98.6712,450,High,Pasar Tradisional,06:00,17:00,45
+LOC_002,Pasar Sei Kambing Medan,Kota Medan,3.5678,98.6574,380,High,Pasar Tradisional,06:00,16:00,40
+LOC_003,Grosir Aksara Medan,Kota Medan,3.5744,98.6937,520,High,Grosir,07:00,18:00,60
+LOC_004,Pasar Sukaramai Medan,Kota Medan,3.5921,98.6831,410,High,Pasar Tradisional,05:30,16:00,45
+LOC_005,Pasar Simpang Limun Medan,Kota Medan,3.5698,98.6689,350,Medium,Pasar Tradisional,06:30,17:00,35
+LOC_006,Pasar Binjai,Kota Binjai,3.6003,98.4861,280,High,Pasar Tradisional,06:00,16:00,40
+LOC_007,Pasar Lubuk Pakam,Deli Serdang,3.5462,98.8551,220,Medium,Pasar Tradisional,06:00,15:00,35
+LOC_008,Pasar Stabat,Langkat,3.7336,98.4426,190,Medium,Pasar Tradisional,05:30,15:00,30
+LOC_009,Pasar Pancur Batu,Deli Serdang,3.6151,98.5653,150,Low,Pasar Tradisional,06:00,14:00,25
+LOC_010,Pasar Sunggal,Deli Serdang,3.5827,98.5827,180,Medium,Pasar Tradisional,06:30,15:00,30
+LOC_011,Pasar Tebing Tinggi,Kota Tebing Tinggi,3.3289,99.1632,250,High,Pasar Tradisional,06:00,16:00,40
+LOC_012,Pasar Pematang Siantar,Kota Pematang Siantar,2.9595,99.0687,320,High,Pasar Tradisional,06:00,17:00,45
+LOC_013,Pasar Berastagi,Karo,3.1931,98.5051,180,Medium,Pasar Tradisional,06:30,15:00,30
+LOC_014,Pasar Kabanjahe,Karo,3.0983,98.4914,200,Medium,Pasar Tradisional,06:00,16:00,35
+LOC_015,Pasar Tanjung Morawa,Deli Serdang,3.5279,98.7792,170,Low,Pasar Tradisional,07:00,14:00,25
+LOC_016,Pasar Kisaran,Asahan,2.9843,99.6375,290,High,Pasar Tradisional,06:00,16:00,40
+LOC_017,Pasar Tanjung Balai,Kota Tanjung Balai,2.9666,99.7884,240,Medium,Pasar Tradisional,06:00,15:00,35
+LOC_018,Pasar Rantau Prapat,Labuhan Batu,2.0968,99.8313,310,High,Pasar Tradisional,06:00,17:00,45
+LOC_019,Pasar Sidikalang,Dairi,2.7389,98.3195,130,Low,Pasar Tradisional,06:30,14:00,25
+LOC_020,Pasar Porsea,Toba Samosir,2.6605,99.0784,160,Medium,Pasar Tradisional,06:00,15:00,30
+LOC_021,Pasar Sei Rampah,Serdang Bedagai,3.4218,99.0147,210,Medium,Pasar Tradisional,06:00,15:00,35
+LOC_022,Pasar Perdagangan,Simalungun,2.8721,99.1542,190,Low,Pasar Tradisional,06:30,14:00,25
+LOC_023,Pasar Tiga Binanga,Karo,3.1167,98.4422,120,Low,Pasar Tradisional,07:00,13:00,20
+LOC_024,Pasar Sibolga,Kota Sibolga,1.7424,98.7791,270,Medium,Pasar Tradisional,06:00,16:00,40
+LOC_025,Pasar Padang Sidempuan,Kota Padang Sidempuan,1.3795,99.2717,300,High,Pasar Tradisional,06:00,17:00,45

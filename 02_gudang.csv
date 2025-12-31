@@ -1,0 +1,4 @@
+warehouse_id,name,alamat,latitude,longitude,capacity_ton,current_stock_ton,operational_cost_day,opening_time,closing_time
+WH_001,Kilang Padi Utama - Medan Marelan,"Jl. Marelan Raya No. 88, Medan Marelan, Medan",3.6847,98.6523,5000,3500,2500000,05:00,20:00
+WH_002,Kilang Padi Cabang - Lubuk Pakam,"Jl. Lintas Sumatera KM 25, Lubuk Pakam, Deli Serdang",3.5462,98.8551,3000,2100,1800000,05:30,19:00
+WH_003,Kilang Padi Cabang - Pematang Siantar,"Jl. Merdeka No. 150, Pematang Siantar",2.9595,99.0687,2000,1400,1500000,06:00,18:00

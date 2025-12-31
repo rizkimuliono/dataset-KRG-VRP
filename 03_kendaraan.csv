@@ -1,0 +1,11 @@
+vehicle_id,type,capacity_ton,fuel_consumption_liter_km,fuel_price_liter,fixed_cost_day,variable_cost_km,avg_speed_kmh,max_distance_km_day,assigned_warehouse,status,fuel_cost_km,total_cost_km
+VH_001,Truk Fuso,10.0,0.3,13000,750000,4500,45,350,WH_001,Available,3900.0,8400.0
+VH_002,Truk Fuso,10.0,0.3,13000,750000,4500,45,350,WH_001,Available,3900.0,8400.0
+VH_003,Truk Fuso,10.0,0.3,13000,750000,4500,45,350,WH_002,Available,3900.0,8400.0
+VH_004,Truk Colt Diesel,7.0,0.25,13000,550000,3800,50,300,WH_001,Available,3250.0,7050.0
+VH_005,Truk Colt Diesel,7.0,0.25,13000,550000,3800,50,300,WH_002,Available,3250.0,7050.0
+VH_006,Truk Colt Diesel,7.0,0.25,13000,550000,3800,50,300,WH_003,Available,3250.0,7050.0
+VH_007,Truk Engkel,4.0,0.18,13000,400000,3000,55,250,WH_001,Available,2340.0,5340.0
+VH_008,Truk Engkel,4.0,0.18,13000,400000,3000,55,250,WH_003,Available,2340.0,5340.0
+VH_009,Pickup L300,1.5,0.12,13000,300000,2200,60,200,WH_001,Available,1560.0,3760.0
+VH_010,Pickup L300,1.5,0.12,13000,300000,2200,60,200,WH_002,Available,1560.0,3760.0
